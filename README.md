@@ -10,8 +10,8 @@ https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json
 
 ## Published Packages (A–Z)
 
-- **[Hub Metric Graphing](https://github.com/rcconsult-hubitat/Hub_Metric_Graphing)** — Self-contained hub diagnostic telemetry, system/radio/mode event annotations, File Manager GZIP storage, and Chart.js/SVG Child Graph Views.
-- **[Hub Sensor Graphing](https://github.com/rcconsult-hubitat/Hub_Sensor_Graphing)** — Self-contained numeric & binary device/sensor historian across 25 capabilities with Hybrid Event + 1m collection, File Manager GZIP storage, history backfill, and Chart.js/SVG Child Graph Views.
+- **[Hub Device Graphing](https://github.com/rcconsult-hubitat/Hub_Device_Graphing)** — Monitor and track your smart home devices and sensors over time on customizable graphs, easily configured for any dashboard via a shortlink or URL parameters.
+- **[Hub Metric Graphing](https://github.com/rcconsult-hubitat/Hub_Metric_Graphing)** — Monitor your Hubitat hub's health, performance, and system events over time on customizable graphs, easily configured for any dashboard via a shortlink or URL parameters.
 
 ## Repository Policy
 

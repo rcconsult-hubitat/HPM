@@ -1,35 +1,36 @@
 {
-    "author":  "Rasmus Christiansen",
-    "gitHubUrl":  "https://github.com/rcconsult-hubitat",
-    "packages":  [
-                     {
-                         "id":  "e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-                         "name":  "Hub Metric Graphing",
-                         "category":  "Utility",
-                         "location":  "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
-                         "description":  "Self-contained Hubitat Elevation diagnostic monitor recording 12 hub \u0026 network health metrics at 1-minute resolution with automatic system/radio/mode event annotations, nightly Columnar Delta v2 + GZIP File Manager compression, and Child Graph View Sub-Apps (Fullscreen Chart.js \u0026 SVG).",
-                         "tags":  [
-                                      "Dashboards",
-                                      "Monitoring",
-                                      "Tools \u0026 Utilities"
-                                  ]
-                     },
-                     {
-                         "id":  "b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-                         "name":  "Hub Sensor Graphing",
-                         "category":  "Utility",
-                         "location":  "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Sensor_Graphing/main/packageManifest.json",
-                         "description":  "Self-contained Hubitat Elevation numeric \u0026 binary sensor historian supporting 25 device capabilities with Hybrid Event + 1-minute collection, history backfill, nightly Columnar Delta v2 + GZIP File Manager compression, non-destructive curve smoothing, and Child Graph View Sub-Apps (Fullscreen Chart.js \u0026 SVG).",
-                         "tags":  [
-                                      "Dashboards",
-                                      "Doors \u0026 Windows",
-                                      "Energy Monitoring",
-                                      "Locks",
-                                      "Monitoring",
-                                      "Safety \u0026 Security",
-                                      "Temperature \u0026 Humidity",
-                                      "Tools \u0026 Utilities"
-                                  ]
-                     }
-                 ]
+  "author": "Rasmus Christiansen",
+  "gitHubUrl": "https://github.com/rcconsult-hubitat",
+  "packages": [
+    {
+      "id": "b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
+      "name": "Hub Device Graphing",
+      "category": "Utility",
+      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
+      "description": "Monitor and track your smart home devices and sensors over time on customizable graphs—easily configured and displayed in any dashboard via a shortlink or URL parameters.",
+      "tags": [
+        "Dashboards",
+        "Doors & Windows",
+        "Energy Monitoring",
+        "Lights & Switches",
+        "Locks",
+        "Monitoring",
+        "Safety & Security",
+        "Temperature & Humidity",
+        "Tools & Utilities"
+      ]
+    },
+    {
+      "id": "e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
+      "name": "Hub Metric Graphing",
+      "category": "Utility",
+      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
+      "description": "Monitor your Hubitat hub's health, performance, and system events over time on customizable graphs—easily configured and displayed in any dashboard via a shortlink or URL parameters.",
+      "tags": [
+        "Dashboards",
+        "Monitoring",
+        "Tools & Utilities"
+      ]
+    }
+  ]
 }
