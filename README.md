@@ -11,6 +11,7 @@ https://raw.githubusercontent.com/rcconsult-hubitat/HPM/main/repository.json
 ## Published Packages (A–Z)
 
 - **[Hub Device Graphing](https://github.com/rcconsult-hubitat/Hub_Device_Graphing)** — Monitor and track your smart home devices and sensors over time on customizable graphs, easily configured for any dashboard via a shortlink or URL parameters.
+- **[Hub Flow Builder](https://github.com/rcconsult-hubitat/Hub_Flow_Builder)** — Build, test, and manage your smart home automations visually on an interactive flow canvas, with guided migration from 32 Hubitat rule apps, dry-run simulation, version history, and optional AI/MCP integration.
 - **[Hub Metric Graphing](https://github.com/rcconsult-hubitat/Hub_Metric_Graphing)** — Monitor your Hubitat hub's health, performance, and system events over time on customizable graphs, easily configured for any dashboard via a shortlink or URL parameters.
 
 ## Repository Policy
