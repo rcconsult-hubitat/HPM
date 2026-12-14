@@ -3,6 +3,27 @@
   "gitHubUrl": "https://github.com/rcconsult-hubitat",
   "packages": [
     {
+      "id": "f1a2b3c4-9d8e-4712-8a6b-5c4d3e2f1a09",
+      "name": "Hub Battery Monitor",
+      "category": "Utility",
+      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
+      "description": "Monitor all battery-powered Hubitat devices in one clean table—with automatic device discovery, offline/stale detection, drain-rate trends and Critical forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
+      "tags": [
+        "Buttons",
+        "Dashboards",
+        "Doors & Windows",
+        "Locks",
+        "Monitoring",
+        "Multi Sensors",
+        "Notifications",
+        "Safety & Security",
+        "Temperature & Humidity",
+        "Tools & Utilities",
+        "Zigbee",
+        "ZWave"
+      ]
+    },
+    {
       "id": "b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
       "name": "Hub Device Graphing",
       "category": "Utility",
