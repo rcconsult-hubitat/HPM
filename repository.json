@@ -7,7 +7,7 @@
       "name": "Hub Battery Monitor",
       "category": "Utility",
       "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Battery_Monitor/main/packageManifest.json",
-      "description": "Monitor all battery-powered Hubitat devices in one clean table—with automatic device discovery, offline/stale detection, drain-rate trends and Critical forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
+      "description": "Monitor all battery-powered Hubitat devices in one clean table—with automatic device discovery, customizable status & drain-trend boundaries, battery-replacement detection, lifetime forecasts, multi-device history comparison, dashboard graph URLs, and customizable alert notifications.",
       "tags": [
         "Buttons",
         "Dashboards",
