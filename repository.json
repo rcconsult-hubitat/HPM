@@ -90,6 +90,23 @@
         "Monitoring",
         "Tools & Utilities"
       ]
+    },
+    {
+      "id": "6d8f2a14-3c9b-47e1-9a52-881144229902",
+      "name": "Hub Network Mapper",
+      "category": "Utility",
+      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Network_Mapper/main/packageManifest.json",
+      "description": "Visualize and troubleshoot your Hubitat Zigbee, Z-Wave, Matter/Thread, LAN, and Multi-Hub network topology on interactive Radial, Tree, and Room-Cluster maps—with 100% read-only zero-radio-traffic RF health diagnostics, parent-chain traces, and Fullscreen/SVG dashboard embeds.",
+      "tags": [
+        "Dashboards",
+        "LAN",
+        "Matter",
+        "Monitoring",
+        "Repeaters & Extenders",
+        "Tools & Utilities",
+        "Zigbee",
+        "ZWave"
+      ]
     }
   ]
 }
