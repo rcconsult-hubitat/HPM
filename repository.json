@@ -43,9 +43,9 @@
     },
     {
       "id": "b7e8c9d0-3f4a-4576-aa8b-9c0d1e2f3a07",
-      "name": "Hub Device Graphing",
+      "name": "Hub Device Grapher",
       "category": "Utility",
-      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Graphing/main/packageManifest.json",
+      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Device_Grapher/main/packageManifest.json",
       "description": "Monitor and track your smart home devices and sensors over time on customizable graphs—easily configured and displayed in any dashboard via a shortlink or URL parameters.",
       "tags": [
         "Dashboards",
@@ -81,9 +81,9 @@
     },
     {
       "id": "e4b5f6a7-0c1d-4243-bd5e-6f7a8b9c0d04",
-      "name": "Hub Metric Graphing",
+      "name": "Hub Metric Grapher",
       "category": "Utility",
-      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Graphing/main/packageManifest.json",
+      "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Metric_Grapher/main/packageManifest.json",
       "description": "Monitor your Hubitat hub's health, performance, and system events over time on customizable graphs—easily configured and displayed in any dashboard via a shortlink or URL parameters.",
       "tags": [
         "Dashboards",
