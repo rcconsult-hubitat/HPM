@@ -28,7 +28,7 @@
       "name": "Hub Bulk Updater",
       "category": "Utility",
       "location": "https://raw.githubusercontent.com/rcconsult-hubitat/Hub_Bulk_Updater/main/packageManifest.json",
-      "description": "Compare and bulk-update device states, room assignments, custom commands, and driver preferences across multiple Hubitat devices side by side—with automatic driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
+      "description": "Compare and bulk-update device states, room assignments, Default Current States, custom commands, and driver preferences across multiple Hubitat devices side by side—with dynamic per-model driver discovery, battery vs. mains power indicators, diff preview, and 1-click Undo.",
       "tags": [
         "Climate Control",
         "Lights & Switches",
